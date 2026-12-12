@@ -1,0 +1,23 @@
+contact_id,account_id,contact_date,contact_channel,contact_outcome
+C1001,A1001,2026-10-20,Phone,Customer Reached
+C1002,A1001,2026-11-05,Email,No Response
+C1003,A1002,2026-10-15,Phone,Promise to Pay
+C1004,A1003,2026-09-10,Phone,No Response
+C1005,A1003,2026-10-08,Email,Customer Reached
+C1006,A1004,2026-11-01,SMS,Promise to Pay
+C1007,A1005,2026-08-20,Phone,Customer Reached
+C1008,A1005,2026-09-25,Email,No Response
+C1009,A1006,2026-10-18, phone ,Customer Reached
+C1010,A1007,2026-10-01,Phone,No Response
+C1011,A1007,2026-11-02,SMS,Promise to Pay
+C1012,A1008,2026-10-30,Email,
+C1013,A1009,2026-10-12,Phone,Account Resolved
+C1014,A1010,2026-08-10,Phone,No Response
+C1015,A1010,2026-09-15,Email,No Response
+C1016,A1011,2026-11-08,SMS,Customer Reached
+C1017,A1012,2026-09-05,Phone,Promise to Pay
+C1018,A1012,2026-10-05,Email,Customer Reached
+C1019,A1013,2026-10-22,PHONE,No Response
+C1020,A1014,2026-11-10,SMS,Promise to Pay
+C1021,A1015,2026-12-03,Phone,Customer Reached
+C1010,A1007,2026-10-01,Phone,No Response

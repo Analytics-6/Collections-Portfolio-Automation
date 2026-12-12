@@ -1,0 +1,17 @@
+account_id,customer_id,product_type,province,original_balance,current_balance,due_date,account_status
+A1001,C501,Credit Card,ON,8500,6200,2026-08-15,Active
+A1002,C502,Personal Loan,BC,12000,9800,2026-09-01,Active
+A1003,C503,Line of Credit,AB,15000,14300,2026-07-20,ACTIVE
+A1004,C504,Credit Card,on,4200,2750,2026-10-05,Active
+A1005,C505,Personal Loan,QC,18000,12100,2026-06-30,Active
+A1006,C506, Credit Card ,ON,6700,5100,2026-09-18,active
+A1007,C507,Line of Credit,MB,11000,8450,2026-08-25,Active
+A1008,C508,Personal Loan,NS,9500,,2026-10-10,Active
+A1009,C509,Credit Card,BC,3600,2900,2026-09-30,Closed
+A1010,C510,Line of Credit,AB,20000,17800,2026-07-05,Active
+A1011,C511,Credit Card,ON,5100,4650,2026-10-20,Active
+A1012,C512,Personal Loan,QC,13500,11200,2026-08-01,Active
+A1013,C513,Line of Credit,SK,7800,7200,2026-09-12,Active
+A1014,C514,Credit Card, on ,2900,1950,2026-10-28,ACTIVE
+A1015,C515,Personal Loan,BC,16000,14800,2026-07-15,Active
+A1007,C507,Line of Credit,MB,11000,8450,2026-08-25,Active

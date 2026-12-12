@@ -1,0 +1,2 @@
+account_id,customer_id,product_type,province,original_balance,current_balance,due_date,account_status
+A1008,C508,Personal Loan,NS,9500,,2026-10-10,Active
